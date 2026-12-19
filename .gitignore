@@ -1,0 +1,18 @@
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+myenv/
+# Generated user material
+uploads/
+results/
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
